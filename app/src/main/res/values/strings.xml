@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Expense Manager</string>
+    <string name="app_description">One stop for managing all your expenses</string>
+    <string name="get_started">Get Started</string>
+    <string name="description">Kuch bhi description</string>
+    <string name="title">Title of app</string>
+    <string name="add_expense">Add Expense</string>
+</resources>
